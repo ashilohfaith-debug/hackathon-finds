@@ -29,3 +29,8 @@
 ### Personal Experiences
 
 - If there’s an option to submit either a demo video or an MVP link, opt for the MVP link—or, ideally, submit both.
+
+### Team
+
+- Your team matters most.
+- 

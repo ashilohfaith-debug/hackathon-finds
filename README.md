@@ -33,4 +33,4 @@
 ### Team
 
 - Your team matters most.
-- 
+- A great team consists of people who are considerate, enthusiastic, hard and smart working.
